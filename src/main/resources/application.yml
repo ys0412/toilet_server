@@ -1,0 +1,26 @@
+server:
+  port: 8801
+spring:
+  application:
+    name: toilet_boot
+  datasource:
+    url: jdbc:mysql://47.102.20.194:3306/toilet?useUnicode=true&characterEncoding=utf-8&serverTimezone=UTC
+    username: root
+    password: Eson_666
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  data:
+    redis:
+      host: 47.102.20.194
+      database: 8
+      password: eson123456
+      port: 6379
+minio:
+  endpoint: http://47.102.20.194:9000
+  accessKey: eson_admin
+  secretKey: eson_123456
+  bucket:
+    review-img: review-img
+wechat:
+  WX_APPID: wx3d6cb88fde45207e
+  WX_SECRET: edb9358bf308150cbb6710319c499b29
+
